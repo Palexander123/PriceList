@@ -38447,6 +38447,245 @@
   "iphone 16 128gb": {
    "c": "elektronik",
    "t": "iphone"
+  },
+  "prosonic wp lader til elbil": {
+   "c": "elektronik",
+   "t": "lader"
+  },
+  "dreame luftfugter": {
+   "c": "elektronik",
+   "t": "luftfugter"
+  },
+  "f.eks. sofabord": {
+   "c": "boligting",
+   "t": "møbler"
+  },
+  "dreame hårtørrer": {
+   "c": "elektronik",
+   "t": "hårtørrer"
+  },
+  "spar 30% på oslo sofaserie": {
+   "c": "boligting",
+   "t": "møbler"
+  },
+  "doro leva e11": {
+   "c": "elektronik",
+   "t": "mobiltelefon"
+  },
+  "samsung galaxy a18 lte 128gb": {
+   "c": "elektronik",
+   "t": "smartphone"
+  },
+  "den leende ko eller président rondelé": {
+   "c": "mejeri",
+   "t": "ost",
+   "g": [
+    "skæreost"
+   ]
+  },
+  "riskiks med chokolade*": {
+   "c": "snacks",
+   "t": "slik",
+   "g": [
+    "chokolade"
+   ]
+  },
+  "gaveindpakning eller til og fra kort*": {
+   "c": "boligting",
+   "t": "gaveartikler"
+  },
+  "sløjfer": {
+   "c": "boligting",
+   "t": "håndarbejde",
+   "g": [
+    "strikning"
+   ]
+  },
+  "royal club eller shaker": {
+   "c": "drikke",
+   "t": "øl",
+   "g": [
+    "ølpakke",
+    "pilsner"
+   ]
+  },
+  "malaco, snøre eller stjerner*": {
+   "c": "snacks",
+   "t": "slik"
+  },
+  "gaveæske eller pose*": {
+   "c": "boligting",
+   "t": "gaveartikler",
+   "g": [
+    "dekoration"
+   ]
+  },
+  "gullón pick crackers": {
+   "c": "snacks",
+   "t": "snacks",
+   "g": [
+    "chips"
+   ]
+  },
+  "hammel pålæg*": {
+   "c": "koed",
+   "t": "pølse",
+   "g": [
+    "pølser",
+    "pålæg"
+   ],
+   "x": [
+    "paalaeg"
+   ]
+  },
+  "dekorationslys*": {
+   "c": "boligting",
+   "t": "dekoration",
+   "g": [
+    "lys",
+    "kalenderlys"
+   ]
+  },
+  "corny müslibars multipak": {
+   "c": "snacks",
+   "t": "snacks",
+   "g": [
+    "müslibar"
+   ]
+  },
+  "pølsehorn, pizzasnegl eller mini foccacia": {
+   "c": "bagning",
+   "t": "bagværk"
+  },
+  "nordthy brownie med belgisk chokolade*": {
+   "c": "snacks",
+   "t": "kager",
+   "g": [
+    "chokolade"
+   ]
+  },
+  "velourbånd": {
+   "c": "boligting",
+   "t": "håndarbejde",
+   "g": [
+    "strikning"
+   ]
+  },
+  "sence timeless touch mini essentials gavesæt": {
+   "c": "husholdning",
+   "t": "kosmetik"
+  },
+  "lillebror ostehaps eller coop føldehavarti": {
+   "c": "mejeri",
+   "t": "ost",
+   "g": [
+    "skiveost"
+   ]
+  },
+  "irma æble- eller bærgløgg*": {
+   "c": "drikke",
+   "t": "gløgg",
+   "g": [
+    "julemad"
+   ]
+  },
+  "drillenissen": {
+   "c": "legetoej",
+   "t": "legetøj",
+   "g": [
+    "dukke"
+   ]
+  },
+  "vibezz digital dream": {
+   "c": "husholdning",
+   "t": "kosmetik",
+   "g": [
+    "showergel"
+   ]
+  },
+  "vibez mythic woman": {
+   "c": "husholdning",
+   "t": "kosmetik",
+   "g": [
+    "showergel"
+   ]
+  },
+  "real time wild action elixir": {
+   "c": "husholdning",
+   "t": "kosmetik"
+  },
+  "sence dark oak gavesæt": {
+   "c": "husholdning",
+   "t": "kosmetik"
+  },
+  "dekoration med kalenderlys*": {
+   "c": "boligting",
+   "t": "dekoration",
+   "g": [
+    "kalenderlys",
+    "julepynt"
+   ]
+  },
+  "lernberger hudpleje": {
+   "c": "husholdning",
+   "t": "kosmetik"
+  },
+  "luminous 630 skin glow serum": {
+   "c": "husholdning",
+   "t": "kosmetik"
+  },
+  "jacquarddug": {
+   "c": "boligting",
+   "t": "boligpynt"
+  },
+  "husk pulver": {
+   "c": "husholdning",
+   "t": "rengøring",
+   "g": [
+    "rengøringsmiddel",
+    "vaskemiddel"
+   ]
+  },
+  "makeup kuffert": {
+   "c": "husholdning",
+   "t": "kosmetik",
+   "g": [
+    "opbevaring"
+   ]
+  },
+  "rimmel lasting finish fondation": {
+   "c": "husholdning",
+   "t": "kosmetik"
+  },
+  "jack daniel´s whiskey": {
+   "c": "drikke",
+   "t": "spiritus",
+   "g": [
+    "alkohol"
+   ]
+  },
+  "calvin klein gavesæt": {
+   "c": "husholdning",
+   "t": "kosmetik",
+   "g": [
+    "showergel"
+   ]
+  },
+  "massagemadras": {
+   "c": "boligting",
+   "t": "møbler"
+  },
+  "kitchenaid classic køkkenmaskine": {
+   "c": "elektronik",
+   "t": "køkkenudstyr"
+  },
+  "tu50u7025f": {
+   "c": "elektronik",
+   "t": "computerudstyr"
+  },
+  "43pqs8501": {
+   "c": "elektronik",
+   "t": "tv"
   }
  }
 }
