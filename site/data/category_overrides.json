@@ -43191,6 +43191,3164 @@
   "55nu800": {
    "c": "elektronik",
    "t": "tv"
+  },
+  "rocca alata amarone": {
+   "c": "vin",
+   "t": "rødvin",
+   "g": [
+    "vin",
+    "økologisk"
+   ]
+  },
+  "thor eller groovy bestiksæt": {
+   "c": "boligting",
+   "t": "køkkenudstyr"
+  },
+  "terrunyo": {
+   "c": "vin",
+   "t": "rødvin",
+   "g": [
+    "vin",
+    "økologisk"
+   ]
+  },
+  "nordisk fjer hybrid topmadras": {
+   "c": "boligting",
+   "t": "møbler"
+  },
+  "ripasso nino ardevi": {
+   "c": "vin",
+   "t": "rødvin",
+   "g": [
+    "vin",
+    "økologisk"
+   ]
+  },
+  "dumle slikpose": {
+   "c": "snacks",
+   "t": "slik",
+   "g": [
+    "konfekt"
+   ]
+  },
+  "nescafé® dolce gusto® mini me 2 kapselkaffemaskine": {
+   "c": "elektronik",
+   "t": "kaffemaskine"
+  },
+  "bosio barolo": {
+   "c": "vin",
+   "t": "rødvin",
+   "g": [
+    "vin",
+    "økologisk"
+   ]
+  },
+  "calvet chardonnay": {
+   "c": "vin",
+   "t": "hvidvin",
+   "g": [
+    "vin",
+    "chardonnay"
+   ]
+  },
+  "rioja bordón crianza": {
+   "c": "vin",
+   "t": "rødvin",
+   "g": [
+    "vin"
+   ]
+  },
+  "francois mantand brut": {
+   "c": "vin",
+   "t": "mousserende vin",
+   "g": [
+    "vin",
+    "økologisk"
+   ]
+  },
+  "solco toscana, fontanafredda barbera d'alba eller langhe chardonnay": {
+   "c": "vin",
+   "t": "hvidvin",
+   "g": [
+    "vin",
+    "chardonnay"
+   ]
+  },
+  "tp-link c310 overvågningskamera": {
+   "c": "elektronik",
+   "t": "kamera"
+  },
+  "breeze kuffert sæt": {
+   "c": "boligting",
+   "t": "kuffert"
+  },
+  "classic universalsaks, 21 cm": {
+   "c": "boligting",
+   "t": "stentøj"
+  },
+  "termokande": {
+   "c": "husholdning",
+   "t": "termokande"
+  },
+  "kropstrimmer eller skægtrimmer": {
+   "c": "husholdning",
+   "t": "håndarbejde"
+  },
+  "blodtryksmåler": {
+   "c": "husholdning",
+   "t": "sundhed"
+  },
+  "pagos del rey 409, unanime eller kungfu girl riesling": {
+   "c": "vin",
+   "t": "hvidvin",
+   "g": [
+    "vin"
+   ]
+  },
+  "fryseposer eller bagepapir": {
+   "c": "husholdning",
+   "t": "opbevaring"
+  },
+  "fugtigt toiletpapir": {
+   "c": "husholdning",
+   "t": "toiletpapir",
+   "g": [
+    "toiletpapir"
+   ]
+  },
+  "coop fryse- eller affaldsposer": {
+   "c": "husholdning",
+   "t": "opbevaring"
+  },
+  "xtra! pasta": {
+   "c": "kolonial",
+   "t": "pasta",
+   "g": [
+    "pasta",
+    "økologisk"
+   ]
+  },
+  "xtra! skraldeposer": {
+   "c": "husholdning",
+   "t": "opbevaring"
+  },
+  "bagepapir": {
+   "c": "husholdning",
+   "t": "opbevaring"
+  },
+  "kærgården original eller let": {
+   "c": "koed",
+   "t": "pølse",
+   "g": [
+    "pålæg",
+    "økologisk"
+   ],
+   "x": [
+    "paalaeg"
+   ]
+  },
+  "coca-cola, fanta, sprite eller fuze": {
+   "c": "drikke",
+   "t": "sodavand",
+   "g": [
+    "sodavand",
+    "cola"
+   ]
+  },
+  "fuldkorn wraps": {
+   "c": "bagning",
+   "t": "wraps",
+   "g": [
+    "brød"
+   ]
+  },
+  "økologisk spaghetti": {
+   "c": "kolonial",
+   "t": "pasta",
+   "g": [
+    "pasta",
+    "økologisk"
+   ]
+  },
+  "luftig skyr": {
+   "c": "mejeri",
+   "t": "skyr",
+   "g": [
+    "skyr"
+   ]
+  },
+  "graasten mayonnaise eller remoulade i tube": {
+   "c": "kolonial",
+   "t": "sauce",
+   "g": [
+    "mayonnaise",
+    "remoulade"
+   ]
+  },
+  "perlekartofler": {
+   "c": "groent",
+   "t": "kartofler",
+   "g": [
+    "rodfrugter"
+   ]
+  },
+  "arla cultura drikkeyoghurt": {
+   "c": "mejeri",
+   "t": "yoghurt",
+   "g": [
+    "økologisk"
+   ]
+  },
+  "kitchen joy jasminris": {
+   "c": "kolonial",
+   "t": "ris"
+  },
+  "lavazza iskaffe": {
+   "c": "drikke",
+   "t": "kaffe"
+  },
+  "kims eller taffel julechips": {
+   "c": "snacks",
+   "t": "chips"
+  },
+  "det gode brød": {
+   "c": "bagning",
+   "t": "brød",
+   "g": [
+    "brød",
+    "rugbrød"
+   ]
+  },
+  "salling pålæg": {
+   "c": "koed",
+   "t": "pålæg",
+   "g": [
+    "pålægssalat",
+    "økologisk"
+   ],
+   "x": [
+    "paalaeg"
+   ]
+  },
+  "gaveindpakning*": {
+   "c": "boligting",
+   "t": "julepynt"
+  },
+  "coop proteinbar eller high5 elektrolyt": {
+   "c": "snacks",
+   "t": "proteinbar",
+   "g": [
+    "økologisk"
+   ]
+  },
+  "garnmarked": {
+   "c": "husholdning",
+   "t": "håndarbejde"
+  },
+  "monastere abbey, nørrebro bryghus eller sol*": {
+   "c": "drikke",
+   "t": "øl",
+   "g": [
+    "øl",
+    "ølpakke",
+    "økologisk"
+   ]
+  },
+  "mutti hakkede tomater": {
+   "c": "kolonial",
+   "t": "tomater",
+   "g": [
+    "hakkede tomater",
+    "økologisk"
+   ]
+  },
+  "state eller powerade*": {
+   "c": "drikke",
+   "t": "energidrik",
+   "g": [
+    "energidrik",
+    "økologisk"
+   ]
+  },
+  "semper to go grød*": {
+   "c": "kolonial",
+   "t": "grød",
+   "g": [
+    "økologisk"
+   ]
+  },
+  "toms slikposer eller go'e stænger*": {
+   "c": "snacks",
+   "t": "slik"
+  },
+  "änglamark økologiske skoleagurker": {
+   "c": "groent",
+   "t": "agurker",
+   "g": [
+    "økologisk"
+   ]
+  },
+  "coop appelsiner": {
+   "c": "groent",
+   "t": "æbler",
+   "g": [
+    "økologisk"
+   ]
+  },
+  "toms, marcipanbrød eller guld barrer*": {
+   "c": "snacks",
+   "t": "konfekt"
+  },
+  "coop tortilla": {
+   "c": "kolonial",
+   "t": "pasta",
+   "g": [
+    "økologisk"
+   ]
+  },
+  "cream cookies 10 pak*": {
+   "c": "snacks",
+   "t": "kiks",
+   "g": [
+    "chokoladebar",
+    "kanelsnegl",
+    "slik"
+   ]
+  },
+  "asp-holmblad have gravlys": {
+   "c": "boligting",
+   "t": "udendørslys",
+   "g": [
+    "lys"
+   ]
+  },
+  "rengøringsmiddel eller rengøringsservietter": {
+   "c": "husholdning",
+   "t": "rengøring",
+   "g": [
+    "rengøringsmiddel",
+    "servietter"
+   ]
+  },
+  "icebergsalat": {
+   "c": "groent",
+   "t": "salat",
+   "g": [
+    "grøntsager"
+   ]
+  },
+  "harvest best aspargessnitter med hoved": {
+   "c": "groent",
+   "t": "asparges",
+   "g": [
+    "grøntsager"
+   ]
+  },
+  "ama flydende, bagning eller stegning": {
+   "c": "kolonial",
+   "t": "olie",
+   "g": [
+    "olivenolie"
+   ]
+  },
+  "kleenex eller palmolive deodorant": {
+   "c": "husholdning",
+   "t": "deodorant",
+   "g": [
+    "servietter"
+   ]
+  },
+  "tulip postej": {
+   "c": "mejeri",
+   "t": "ost",
+   "g": [
+    "skiveost"
+   ]
+  },
+  "stella artois eller leffe blond": {
+   "c": "drikke",
+   "t": "øl",
+   "g": [
+    "pilsner",
+    "ølpakke",
+    "alkohol"
+   ]
+  },
+  "nestlé, daim eller marabou bars": {
+   "c": "snacks",
+   "t": "chokoladebar",
+   "g": [
+    "chokolade",
+    "slik",
+    "konfekt"
+   ]
+  },
+  "the birkes, kanelsnegl eller spandauer med creme*": {
+   "c": "bagning",
+   "t": "kager",
+   "g": [
+    "kanelsnegl",
+    "kager"
+   ]
+  },
+  "jensens køkken flæskestegs- eller andesauce": {
+   "c": "kolonial",
+   "t": "sauce",
+   "g": [
+    "madlavning"
+   ]
+  },
+  "corona, leffe, peroni eller singha øl*": {
+   "c": "drikke",
+   "t": "øl",
+   "g": [
+    "ølpakke",
+    "alkohol"
+   ]
+  },
+  "graasten italiensk- eller karrysalat": {
+   "c": "groent",
+   "t": "salat",
+   "g": [
+    "grøntsager"
+   ]
+  },
+  "valsemøllen hvedemel*": {
+   "c": "bagning",
+   "t": "hvedemel"
+  },
+  "pålækker pålæg*": {
+   "c": "koed",
+   "t": "pålæg",
+   "g": [
+    "paalaeg",
+    "skiveost",
+    "ost"
+   ],
+   "x": [
+    "paalaeg"
+   ]
+  },
+  "coop lammefjordskartofler fra storøhage": {
+   "c": "groent",
+   "t": "kartofler",
+   "g": [
+    "rodfrugter"
+   ]
+  },
+  "coop romkugler, træstammer eller mazarintærte*": {
+   "c": "snacks",
+   "t": "kager",
+   "g": [
+    "julekager"
+   ]
+  },
+  "aarstiderne økologiske citroner": {
+   "c": "groent",
+   "t": "citroner",
+   "g": [
+    "økologisk"
+   ]
+  },
+  "gestus grøntsager": {
+   "c": "frost",
+   "t": "grøntsager",
+   "g": [
+    "grøntsager",
+    "frostvarer"
+   ]
+  },
+  "asp-holmblad olielys": {
+   "c": "boligting",
+   "t": "udendørslys",
+   "g": [
+    "lys"
+   ]
+  },
+  "pedigree, dreamies, latz party mix": {
+   "c": "snacks",
+   "t": "slik",
+   "g": [
+    "dyrefoder",
+    "konfekt"
+   ]
+  },
+  "arla laktosefri piskefløde eller hytteost*": {
+   "c": "mejeri",
+   "t": "fløde",
+   "g": [
+    "ost"
+   ]
+  },
+  "thise økologisk jerseymælk": {
+   "c": "mejeri",
+   "t": "mælk",
+   "g": [
+    "økologisk"
+   ]
+  },
+  "gestus kartofler på glas": {
+   "c": "frost",
+   "t": "kartofler",
+   "g": [
+    "frostvarer"
+   ]
+  },
+  "jordan eller salvequick": {
+   "c": "husholdning",
+   "t": "rengøring",
+   "g": [
+    "servietter",
+    "opvaskemiddel"
+   ]
+  },
+  "navito panerede fisk": {
+   "c": "frost",
+   "t": "fisk",
+   "g": [
+    "paneret fisk",
+    "fiskefilet",
+    "frostvarer"
+   ]
+  },
+  "stryhns postej, julesylte eller røget medister": {
+   "c": "koed",
+   "t": "pølse"
+  },
+  "finton's store tarteletter": {
+   "c": "bagning",
+   "t": "kager",
+   "g": [
+    "frostvarer",
+    "færdigret"
+   ],
+   "x": [
+    "faerdigret"
+   ]
+  },
+  "næmt flødekartofler": {
+   "c": "groent",
+   "t": "kartofler",
+   "g": [
+    "rodfrugter"
+   ]
+  },
+  "karen volf møn kiks": {
+   "c": "snacks",
+   "t": "kiks",
+   "g": [
+    "chokolade",
+    "slik"
+   ]
+  },
+  "spøg og skæmt": {
+   "c": "andet",
+   "t": "legetøj",
+   "g": [
+    "actionlegetøj",
+    "spiltilbehør"
+   ]
+  },
+  "oreo, lu petit, ecolier, bastogne eller salling cookies": {
+   "c": "snacks",
+   "t": "kiks",
+   "g": [
+    "chokoladebar",
+    "slik"
+   ]
+  },
+  "arla protein drik, budding eller mousse": {
+   "c": "mejeri",
+   "t": "yoghurt"
+  },
+  "rødkål eller rødbeder": {
+   "c": "groent",
+   "t": "rodfrugter",
+   "g": [
+    "rødkål"
+   ]
+  },
+  "irma danske aspargeskartofler fra strandlyst": {
+   "c": "groent",
+   "t": "kartofler",
+   "g": [
+    "rodfrugter"
+   ]
+  },
+  "brune champignoner": {
+   "c": "groent",
+   "t": "champignoner",
+   "g": [
+    "grøntsager"
+   ]
+  },
+  "schulstad signaturbrød*": {
+   "c": "bagning",
+   "t": "brød",
+   "g": [
+    "rugbrød"
+   ]
+  },
+  "thise økologisk skyr eller græsk inspireret yoghurt": {
+   "c": "mejeri",
+   "t": "yoghurt",
+   "g": [
+    "skyr",
+    "græsk yoghurt"
+   ]
+  },
+  "fiskefileter*": {
+   "c": "frost",
+   "t": "fisk",
+   "g": [
+    "fiskefilet",
+    "frostvarer",
+    "skaldyr"
+   ]
+  },
+  "årskalendere 2027*": {
+   "c": "boligting",
+   "t": "kalender",
+   "g": [
+    "boligindretning"
+   ]
+  },
+  "coop svesker": {
+   "c": "groent",
+   "t": "svesker",
+   "g": [
+    "økologisk"
+   ]
+  },
+  "heinz eller kraft mayonnaise*": {
+   "c": "kolonial",
+   "t": "sauce",
+   "g": [
+    "mayonnaise",
+    "sauce"
+   ]
+  },
+  "coop tærte eller færdigret": {
+   "c": "frost",
+   "t": "færdigret",
+   "g": [
+    "frostvarer"
+   ],
+   "x": [
+    "faerdigret"
+   ]
+  },
+  "økolandet økologisk revet ost": {
+   "c": "mejeri",
+   "t": "ost",
+   "g": [
+    "skæreost"
+   ]
+  },
+  "coop hvidløgsbrød, madbrød eller ciabatta baguette": {
+   "c": "frost",
+   "t": "brød",
+   "g": [
+    "frostvarer"
+   ]
+  },
+  "irma frisk pappardelle eller tagliolini": {
+   "c": "kolonial",
+   "t": "pasta",
+   "g": [
+    "nudler"
+   ]
+  },
+  "jensens originale æbleskiver": {
+   "c": "frost",
+   "t": "kager",
+   "g": [
+    "frostvarer",
+    "færdigret"
+   ],
+   "x": [
+    "faerdigret"
+   ]
+  },
+  "becel flydende original, becel let eller oma stege & bage": {
+   "c": "kolonial",
+   "t": "olie"
+  },
+  "kram & kærlighed bagegrej": {
+   "c": "boligting",
+   "t": "bagegrej",
+   "g": [
+    "køkkenudstyr",
+    "boligindretning"
+   ]
+  },
+  "pama ris": {
+   "c": "kolonial",
+   "t": "ris"
+  },
+  "fredsted brevte eller coop kaffekapsler": {
+   "c": "kolonial",
+   "t": "kaffe",
+   "g": [
+    "kaffe"
+   ]
+  },
+  "knorr bouillon eller fond du chef": {
+   "c": "kolonial",
+   "t": "sauce",
+   "g": [
+    "suppe"
+   ]
+  },
+  "coop tomater": {
+   "c": "groent",
+   "t": "tomater",
+   "g": [
+    "grøntsager"
+   ]
+  },
+  "rose kyllingetoppings": {
+   "c": "koed",
+   "t": "kyllingetoppings",
+   "g": [
+    "kylling",
+    "hakket kød"
+   ]
+  },
+  "friland økologisk pålæg eller postej*": {
+   "c": "koed",
+   "t": "pålæg",
+   "g": [
+    "pålæg",
+    "økologisk"
+   ],
+   "x": [
+    "paalaeg"
+   ]
+  },
+  "beauvais eller zelected survarer": {
+   "c": "frost",
+   "t": "varme drikke",
+   "g": [
+    "varme drikke",
+    "juice"
+   ]
+  },
+  "løgismose kefir": {
+   "c": "mejeri",
+   "t": "kefir",
+   "g": [
+    "kefir",
+    "yoghurt",
+    "græsk yoghurt"
+   ]
+  },
+  "øgo økologiske appelsiner": {
+   "c": "groent",
+   "t": "appelsiner",
+   "g": [
+    "æbler",
+    "økologisk"
+   ]
+  },
+  "dava økologiske danske æg": {
+   "c": "mejeri",
+   "t": "æg",
+   "g": [
+    "æg",
+    "økologisk"
+   ]
+  },
+  "dolmio pastasauce": {
+   "c": "kolonial",
+   "t": "sauce",
+   "g": [
+    "pasta",
+    "sauce"
+   ]
+  },
+  "peka brunede kartofler eller coop flødekartofler*": {
+   "c": "frost",
+   "t": "kartofler",
+   "g": [
+    "kartofler"
+   ]
+  },
+  "thise yoghurt, aktiv yoghurt eller acido": {
+   "c": "mejeri",
+   "t": "yoghurt",
+   "g": [
+    "yoghurt"
+   ]
+  },
+  "dan cake premium kager*": {
+   "c": "bagning",
+   "t": "kager",
+   "g": [
+    "kager",
+    "kage"
+   ]
+  },
+  "røget hamburgerryg eller nakkefilet af gris": {
+   "c": "koed",
+   "t": "grisekød",
+   "g": [
+    "grisekød",
+    "nakkefilet"
+   ]
+  },
+  "royal greenland store grønlandske rejer eller rahbek rødspættefileter med sprød ovnklar panering": {
+   "c": "frost",
+   "t": "rejer",
+   "g": [
+    "skaldyr",
+    "rejer"
+   ]
+  },
+  "royal greenland store grønlandske rejer": {
+   "c": "frost",
+   "t": "rejer",
+   "g": [
+    "skaldyr",
+    "rejer"
+   ]
+  },
+  "lu tuc original trio ostekiks": {
+   "c": "mejeri",
+   "t": "ost",
+   "g": [
+    "ost",
+    "skiveost"
+   ]
+  },
+  "asp-holmblad juletræslys": {
+   "c": "boligting",
+   "t": "julelys",
+   "g": [
+    "julelys",
+    "julepynt",
+    "stearinlys"
+   ]
+  },
+  "selvslukkende julelys": {
+   "c": "boligting",
+   "t": "julelys",
+   "g": [
+    "julelys",
+    "julepynt"
+   ]
+  },
+  "kinder chokolade": {
+   "c": "snacks",
+   "t": "chokolade",
+   "g": [
+    "chokolade",
+    "chokoladebar"
+   ]
+  },
+  "breakfast from bells chunky granola": {
+   "c": "kolonial",
+   "t": "granola",
+   "g": [
+    "morgenmad"
+   ]
+  },
+  "risengrød eller risalamande": {
+   "c": "bagning",
+   "t": "risengrød",
+   "g": [
+    "kager"
+   ]
+  },
+  "salling bourbon vanilje eller maison george fond": {
+   "c": "kolonial",
+   "t": "fond"
+  },
+  "santa maria krydderi i glas eller tex mex": {
+   "c": "kolonial",
+   "t": "krydderi"
+  },
+  "rynkeby 16 serien eller rynkeby frugt frisk juice": {
+   "c": "drikke",
+   "t": "juice",
+   "g": [
+    "juice"
+   ]
+  },
+  "fiske- eller sildefilet": {
+   "c": "frost",
+   "t": "fisk",
+   "g": [
+    "fiskefilet",
+    "sild",
+    "laksefilet"
+   ]
+  },
+  "nørregade bolcher, panda lakrids eller skittles": {
+   "c": "snacks",
+   "t": "slik",
+   "g": [
+    "slik"
+   ]
+  },
+  "varmrøget-, røget- eller gravad laks": {
+   "c": "fisk",
+   "t": "lakser"
+  },
+  "schulstad levebrød hvedebrød eller sødmælksbrød*": {
+   "c": "bagning",
+   "t": "brød",
+   "g": [
+    "brød"
+   ]
+  },
+  "xtra! müsli eller granola": {
+   "c": "kolonial",
+   "t": "müsli",
+   "g": [
+    "morgenmadsprodukt"
+   ]
+  },
+  "toffifee, werthers eller riesen*": {
+   "c": "snacks",
+   "t": "slik",
+   "g": [
+    "slik"
+   ]
+  },
+  "bornholmerkiksen, tuc 3-pak eller ostekiks": {
+   "c": "snacks",
+   "t": "ostekiks"
+  },
+  "ribena*": {
+   "c": "drikke",
+   "t": "juice",
+   "g": [
+    "juice"
+   ]
+  },
+  "nordthy slikpose*": {
+   "c": "snacks",
+   "t": "slik",
+   "g": [
+    "slik"
+   ]
+  },
+  "havets fiske- eller laksefrikadeller": {
+   "c": "frost",
+   "t": "frikadeller",
+   "g": [
+    "frikadeller"
+   ]
+  },
+  "innocent kids smoothies": {
+   "c": "drikke",
+   "t": "smoothies",
+   "g": [
+    "juice"
+   ]
+  },
+  "øgo økologiske mandler": {
+   "c": "kolonial",
+   "t": "nødder",
+   "g": [
+    "nødder",
+    "mandler",
+    "økologisk"
+   ]
+  },
+  "lu tuc original 3-pak": {
+   "c": "mejeri",
+   "t": "ost"
+  },
+  "løgismose rødkål": {
+   "c": "groent",
+   "t": "rødkål",
+   "g": [
+    "rødkål",
+    "grøntsager",
+    "rodfrugter"
+   ]
+  },
+  "tulip bacon i skiver eller tern": {
+   "c": "koed",
+   "t": "bacon",
+   "g": [
+    "bacon"
+   ]
+  },
+  "maizena jævner eller majsstivelse": {
+   "c": "kolonial",
+   "t": "majsstivelse"
+  },
+  "coop sildefileter eller rejer*": {
+   "c": "frost",
+   "t": "rejer",
+   "g": [
+    "skaldyr",
+    "rejer"
+   ]
+  },
+  "365 minirisk eller coop vaskemiddel": {
+   "c": "husholdning",
+   "t": "vaskemiddel",
+   "g": [
+    "vaskemiddel",
+    "opvaskemiddel"
+   ]
+  },
+  "irma knækbrød": {
+   "c": "bagning",
+   "t": "knækbrød",
+   "g": [
+    "knækbrød",
+    "brød"
+   ]
+  },
+  "gestus danske frilandsæg": {
+   "c": "mejeri",
+   "t": "æg",
+   "g": [
+    "æg",
+    "økologisk"
+   ]
+  },
+  "wasa runda, crackers, crunchy bites eller biscuit": {
+   "c": "snacks",
+   "t": "biscuit",
+   "g": [
+    "knækbrød"
+   ]
+  },
+  "aarstiderne danske økologiske svampe": {
+   "c": "groent",
+   "t": "svampe",
+   "g": [
+    "økologisk"
+   ]
+  },
+  "ajax, klorin, dun-let eller pink stuff": {
+   "c": "husholdning",
+   "t": "rengøring",
+   "g": [
+    "rengøring"
+   ]
+  },
+  "gestus stenfri røde druer": {
+   "c": "groent",
+   "t": "druer",
+   "g": [
+    "druer"
+   ]
+  },
+  "derma family hår- eller kropspleje": {
+   "c": "husholdning",
+   "t": "plejeprodukt",
+   "g": [
+    "shampoo"
+   ]
+  },
+  "aarstiderne økologiske klementiner": {
+   "c": "groent",
+   "t": "frugt",
+   "g": [
+    "æbler",
+    "julemad",
+    "økologisk"
+   ]
+  },
+  "asp-holmblad stagelys": {
+   "c": "boligting",
+   "t": "dekoration",
+   "g": [
+    "stagelys",
+    "udendørslys",
+    "julelys",
+    "lys"
+   ]
+  },
+  "kyllingeunderlår eller udbenede -overlår": {
+   "c": "koed",
+   "t": "kød",
+   "g": [
+    "kylling",
+    "kyllingelår",
+    "fersk kød"
+   ]
+  },
+  "løgismose suppe": {
+   "c": "kolonial",
+   "t": "suppe",
+   "g": [
+    "suppe",
+    "kartofler",
+    "grøntsager"
+   ]
+  },
+  "salling princip kirsebærsauce": {
+   "c": "kolonial",
+   "t": "sauce",
+   "g": [
+    "sauce"
+   ]
+  },
+  "bagetilbehør": {
+   "c": "bagning",
+   "t": "tilbehør",
+   "g": [
+    "kransekage",
+    "tilbehør"
+   ]
+  },
+  "karen volf økologiske pebernødder": {
+   "c": "snacks",
+   "t": "nødder",
+   "g": [
+    "nødder",
+    "økologisk"
+   ]
+  },
+  "biltilbehør": {
+   "c": "andet",
+   "t": "biltilbehør"
+  },
+  "bageform i silikone": {
+   "c": "bagning",
+   "t": "tilbehør",
+   "g": [
+    "tilbehør"
+   ]
+  },
+  "drinkstilbehør": {
+   "c": "andet",
+   "t": "drinkstilbehør",
+   "g": [
+    "tilbehør"
+   ]
+  },
+  "isterningeform": {
+   "c": "bagning",
+   "t": "tilbehør",
+   "g": [
+    "tilbehør"
+   ]
+  },
+  "dunlop biltilbehør": {
+   "c": "husholdning",
+   "t": "rengøring",
+   "g": [
+    "rengøringsmiddel"
+   ]
+  },
+  "terninger med duft": {
+   "c": "legetoej",
+   "t": "legetøj",
+   "g": [
+    "legetøj"
+   ]
+  },
+  "italiensk pizza": {
+   "c": "frost",
+   "t": "færdigmad",
+   "g": [
+    "pizza",
+    "frostvarer",
+    "færdigret"
+   ],
+   "x": [
+    "faerdigret"
+   ]
+  },
+  "philadelphia, puck eller børnesnacks": {
+   "c": "mejeri",
+   "t": "ost",
+   "g": [
+    "skiveost",
+    "ost"
+   ]
+  },
+  "purepower eller state elektrolytter": {
+   "c": "drikke",
+   "t": "energidrik",
+   "g": [
+    "energidrik"
+   ]
+  },
+  "neutral shower": {
+   "c": "husholdning",
+   "t": "showergel",
+   "g": [
+    "showergel",
+    "husholdning"
+   ]
+  },
+  "royal greenland rejer": {
+   "c": "fisk",
+   "t": "skaldyr",
+   "g": [
+    "rejer",
+    "skaldyr",
+    "fisk"
+   ]
+  },
+  "carr’s kiks til ost, wasa delicate eller runda": {
+   "c": "snacks",
+   "t": "kiks",
+   "g": [
+    "tilbehør"
+   ]
+  },
+  "pedersens udvalgte danske ida tomater": {
+   "c": "groent",
+   "t": "tomater",
+   "g": [
+    "økologisk"
+   ]
+  },
+  "coop ribbensteg": {
+   "c": "koed",
+   "t": "kød",
+   "g": [
+    "grisekød",
+    "steg"
+   ]
+  },
+  "skrabeæg": {
+   "c": "mejeri",
+   "t": "æg",
+   "g": [
+    "æg",
+    "morgenmad"
+   ]
+  },
+  "ajax rengøringsmiddel eller vel 2-pak opvaskemiddel": {
+   "c": "husholdning",
+   "t": "rengøring",
+   "g": [
+    "opvaskemiddel",
+    "rengøring"
+   ]
+  },
+  "c - tilbehørssalater": {
+   "c": "groent",
+   "t": "salat",
+   "g": [
+    "grøntsager"
+   ]
+  },
+  "stor bagt leverpostej": {
+   "c": "koed",
+   "t": "pålæg",
+   "g": [
+    "leverpostej",
+    "pålæg"
+   ],
+   "x": [
+    "paalaeg"
+   ]
+  },
+  "coop grana padano": {
+   "c": "mejeri",
+   "t": "ost",
+   "g": [
+    "ost",
+    "skæreost"
+   ]
+  },
+  "bornholmergrisen hakket grisekød 8-12% eller julemedister": {
+   "c": "koed",
+   "t": "kød",
+   "g": [
+    "grisekød",
+    "hakket kød",
+    "julemad"
+   ]
+  },
+  "økologisk godmorgen eller valsølille juice*": {
+   "c": "drikke",
+   "t": "juice",
+   "g": [
+    "juice",
+    "økologisk",
+    "morgenmad"
+   ]
+  },
+  "klorin eller cillit bang rengøringsmiddel*": {
+   "c": "husholdning",
+   "t": "rengøring",
+   "g": [
+    "rengøringsmiddel",
+    "rengøring"
+   ]
+  },
+  "klorin eller cillit bang rengøringsmiddel": {
+   "c": "husholdning",
+   "t": "rengøring",
+   "g": [
+    "rengøringsmiddel",
+    "rengøring"
+   ]
+  },
+  "gestus snacktomater": {
+   "c": "groent",
+   "t": "tomater"
+  },
+  "rynkeby rigtig smoothie eller vitamin squeeze": {
+   "c": "drikke",
+   "t": "juice",
+   "g": [
+    "juice"
+   ]
+  },
+  "bornholmske rugkiks eller carr's biscuits for cheese": {
+   "c": "snacks",
+   "t": "kiks",
+   "g": [
+    "økologisk"
+   ]
+  },
+  "frejdahl, grimbergen, kronenbourg eller jacobsen øl": {
+   "c": "drikke",
+   "t": "øl",
+   "g": [
+    "øl",
+    "pilsner"
+   ]
+  },
+  "økologisk godmorgen juice": {
+   "c": "drikke",
+   "t": "juice",
+   "g": [
+    "juice",
+    "økologisk",
+    "morgenmad"
+   ]
+  },
+  "aquafresh freshmint eller parodontax": {
+   "c": "husholdning",
+   "t": "tandpleje",
+   "g": [
+    "tandpasta",
+    "tandpleje"
+   ]
+  },
+  "godt papir køkkenrulle eller toiletpapir": {
+   "c": "husholdning",
+   "t": "toiletpapir",
+   "g": [
+    "toiletpapir",
+    "husholdning"
+   ]
+  },
+  "økologiske dadler": {
+   "c": "groent",
+   "t": "frugt",
+   "g": [
+    "dadler",
+    "økologisk"
+   ]
+  },
+  "næmt spidskålssalat med cremet dressing": {
+   "c": "groent",
+   "t": "salat"
+  },
+  "änglamark økologiske envy æbler": {
+   "c": "groent",
+   "t": "frugt",
+   "g": [
+    "æbler",
+    "økologisk"
+   ]
+  },
+  "dr. oetker tradizionale eller casa di mama pizza": {
+   "c": "frost",
+   "t": "færdigmad",
+   "g": [
+    "pizza",
+    "frostvarer",
+    "færdigret"
+   ],
+   "x": [
+    "faerdigret"
+   ]
+  },
+  "løgismose økologisk kirsebærsauce eller æble & ribsgele": {
+   "c": "kolonial",
+   "t": "sauce",
+   "g": [
+    "sauce"
+   ]
+  },
+  "sensodyne tandpasta": {
+   "c": "husholdning",
+   "t": "tandpleje",
+   "g": [
+    "tandpasta",
+    "tandpleje"
+   ]
+  },
+  "navito panerede fiskefileter": {
+   "c": "frost",
+   "t": "færdigmad",
+   "g": [
+    "fiskefilet",
+    "frostvarer",
+    "færdigret"
+   ],
+   "x": [
+    "faerdigret"
+   ]
+  },
+  "panerede fiskefileter eller glutenfri rødspættefileter": {
+   "c": "frost",
+   "t": "færdigmad",
+   "g": [
+    "fiskefilet",
+    "frostvarer",
+    "færdigret"
+   ],
+   "x": [
+    "faerdigret"
+   ]
+  },
+  "tørsaltet bacon": {
+   "c": "koed",
+   "t": "pålæg",
+   "g": [
+    "bacon",
+    "pålæg"
+   ],
+   "x": [
+    "paalaeg"
+   ]
+  },
+  "lillebror ostehaps": {
+   "c": "mejeri",
+   "t": "ost",
+   "g": [
+    "ost",
+    "skiveost"
+   ]
+  },
+  "irma pålægschokolade": {
+   "c": "snacks",
+   "t": "chokolade",
+   "g": [
+    "chokolade"
+   ]
+  },
+  "skridsikre damestrømper med for": {
+   "c": "boligting",
+   "t": "tøj",
+   "g": [
+    "strømper"
+   ]
+  },
+  "irma økologisk surdejsbaguette": {
+   "c": "kolonial",
+   "t": "brød",
+   "g": [
+    "brød",
+    "rugbrød",
+    "økologisk"
+   ]
+  },
+  "flæskesteg af dansk frilandsgris - frost": {
+   "c": "frost",
+   "t": "flæskesteg",
+   "g": [
+    "grisekød",
+    "frostvarer",
+    "flæskesteg"
+   ]
+  },
+  "malaco slikpose, skipper’s mini pipes eller cloetta juleskum": {
+   "c": "snacks",
+   "t": "slik",
+   "g": [
+    "juleslik",
+    "konfekt"
+   ]
+  },
+  "citruspresser": {
+   "c": "boligting",
+   "t": "køkkenudstyr",
+   "g": [
+    "stentøj",
+    "køkkenudstyr"
+   ]
+  },
+  "kokkeviskestykke": {
+   "c": "boligting",
+   "t": "køkkenudstyr",
+   "g": [
+    "stentøj",
+    "køkkenudstyr"
+   ]
+  },
+  "serveringsgryde- eller fad": {
+   "c": "boligting",
+   "t": "køkkenudstyr",
+   "g": [
+    "opbevaring"
+   ]
+  },
+  "foldbar affaldsbeholder": {
+   "c": "husholdning",
+   "t": "affaldsbeholder",
+   "g": [
+    "opbevaring",
+    "plastboks"
+   ]
+  },
+  "forrudedækken": {
+   "c": "boligting",
+   "t": "udendørslys",
+   "g": [
+    "udendørslys"
+   ]
+  },
+  "lys med glimmer": {
+   "c": "boligting",
+   "t": "lys",
+   "g": [
+    "julelys",
+    "stearinlys",
+    "adventslys"
+   ]
+  },
+  "kopholder til nakkestøtte": {
+   "c": "boligting",
+   "t": "tilbehør"
+  },
+  "coop mandler": {
+   "c": "kolonial",
+   "t": "nødder",
+   "g": [
+    "mandler",
+    "nødder",
+    "økologisk"
+   ]
+  },
+  "irma store appelsiner eller klementiner i julesæk": {
+   "c": "groent",
+   "t": "æbler",
+   "g": [
+    "æbler",
+    "julepynt"
+   ]
+  },
+  "coop røget- eller gravad laks": {
+   "c": "fisk",
+   "t": "laks",
+   "g": [
+    "laksefilet",
+    "skaldyr"
+   ]
+  },
+  "hønsekød i tern": {
+   "c": "frost",
+   "t": "kylling",
+   "g": [
+    "kyllingekød",
+    "frostvarer"
+   ]
+  },
+  "højer økologisk spegepølse": {
+   "c": "koed",
+   "t": "pølse",
+   "g": [
+    "spegepølse",
+    "økologisk",
+    "pølser"
+   ]
+  },
+  "katjes slikpose*": {
+   "c": "snacks",
+   "t": "slik",
+   "g": [
+    "konfekt",
+    "julepynt"
+   ]
+  },
+  "castello hård ost eller grana padano": {
+   "c": "mejeri",
+   "t": "ost",
+   "g": [
+    "skæreost",
+    "ost"
+   ]
+  },
+  "irma økologisk chokoladeplade": {
+   "c": "snacks",
+   "t": "chokolade",
+   "g": [
+    "chokoladebar",
+    "chokolade",
+    "økologisk"
+   ]
+  },
+  "kellogg's morgenmad*": {
+   "c": "kolonial",
+   "t": "morgenmad",
+   "g": [
+    "morgenmadsprodukt",
+    "økologisk"
+   ]
+  },
+  "super kræs klassisk kebab*": {
+   "c": "koed",
+   "t": "kebab",
+   "g": [
+    "økologisk",
+    "færdigret"
+   ],
+   "x": [
+    "faerdigret"
+   ]
+  },
+  "mutti hakkede tomater 3-pak": {
+   "c": "kolonial",
+   "t": "tomater",
+   "g": [
+    "hakkede tomater",
+    "sauce",
+    "grøntsager"
+   ]
+  },
+  "änglamark vaskemiddel eller opvasketabs": {
+   "c": "husholdning",
+   "t": "vaskemiddel",
+   "g": [
+    "opvaskemiddel",
+    "rengøring"
+   ]
+  },
+  "peter larsen kaffe blanding 66 formalet kaffe": {
+   "c": "kolonial",
+   "t": "kaffe",
+   "g": [
+    "formalet kaffe",
+    "kaffe",
+    "specialkaffe"
+   ]
+  },
+  "zanetti grana padano": {
+   "c": "mejeri",
+   "t": "ost",
+   "g": [
+    "skæreost",
+    "ost"
+   ]
+  },
+  "merrild, karat elller lavazza formalet kaffe": {
+   "c": "kolonial",
+   "t": "kaffe",
+   "g": [
+    "formalet kaffe",
+    "kaffe",
+    "specialkaffe"
+   ]
+  },
+  "cloetta eller nestle slikmarked": {
+   "c": "snacks",
+   "t": "slik",
+   "g": [
+    "konfekt",
+    "julepynt"
+   ]
+  },
+  "merrild eller bki formalet kaffe": {
+   "c": "kolonial",
+   "t": "kaffe",
+   "g": [
+    "formalet kaffe",
+    "kaffe",
+    "specialkaffe"
+   ]
+  },
+  "toblerone eller lindt excellence plade": {
+   "c": "snacks",
+   "t": "chokolade",
+   "g": [
+    "chokoladebar",
+    "chokolade",
+    "konfekt"
+   ]
+  },
+  "malaco, skippers mini eller polly": {
+   "c": "snacks",
+   "t": "slik",
+   "g": [
+    "konfekt",
+    "julepynt"
+   ]
+  },
+  "fiskefilet": {
+   "c": "fisk",
+   "t": "fiskefilet",
+   "g": [
+    "fisk",
+    "skaldyr",
+    "fersk fisk"
+   ]
+  },
+  "irma manchego eller queso iberico reserva*": {
+   "c": "mejeri",
+   "t": "ost",
+   "g": [
+    "skæreost",
+    "ost",
+    "spansk vin"
+   ]
+  },
+  "grøn balance økologisk is, isvafler eller ispinde": {
+   "c": "frost",
+   "t": "is",
+   "g": [
+    "frostvarer"
+   ]
+  },
+  "hakket dansk okse- og grisekød 8-12 %": {
+   "c": "koed",
+   "t": "hakket kød",
+   "g": [
+    "hakket oksekød",
+    "grisekød"
+   ]
+  },
+  "aarstiderne økologisk lemonade eller appelsinjuice": {
+   "c": "drikke",
+   "t": "juice",
+   "g": [
+    "økologisk"
+   ]
+  },
+  "royal eller heineken alkoholfri": {
+   "c": "drikke",
+   "t": "øl",
+   "g": [
+    "øl",
+    "ølpakke"
+   ]
+  },
+  "rock&roots eller il capolavoro": {
+   "c": "vin",
+   "t": "vin",
+   "g": [
+    "rødvin",
+    "hvidvin",
+    "fransk vin"
+   ]
+  },
+  "rose hel dansk kylling": {
+   "c": "koed",
+   "t": "kylling",
+   "g": [
+    "hel kylling",
+    "kyllingekød",
+    "fersk kød"
+   ]
+  },
+  "nødder eller mandler": {
+   "c": "kolonial",
+   "t": "nødder",
+   "g": [
+    "mandler",
+    "nødder",
+    "økologisk"
+   ]
+  },
+  "auguste bessac côtes-du-rhône eller robert charton bordeaux": {
+   "c": "vin",
+   "t": "vin",
+   "g": [
+    "rødvin",
+    "hvidvin",
+    "fransk vin"
+   ]
+  },
+  "irma økologisk marmelade": {
+   "c": "kolonial",
+   "t": "marmelade",
+   "g": [
+    "marmelade",
+    "økologisk"
+   ]
+  },
+  "stuhr shampoo eller balsam": {
+   "c": "husholdning",
+   "t": "shampoo",
+   "g": [
+    "shampoo"
+   ]
+  },
+  "irma køkkentekstiler": {
+   "c": "boligting",
+   "t": "køkkenudstyr",
+   "g": [
+    "strikning"
+   ]
+  },
+  "røde kronelys": {
+   "c": "boligting",
+   "t": "lys",
+   "g": [
+    "julelys",
+    "kronelys",
+    "adventslys"
+   ]
+  },
+  "nakkefilet, nakkesteg eller ribbenssteg af dansk frilandsgris": {
+   "c": "koed",
+   "t": "flæskesteg",
+   "g": [
+    "grisekød",
+    "frostvarer"
+   ]
+  },
+  "flæsk i skiver eller nakke-koteletter af dansk frilandsgris": {
+   "c": "koed",
+   "t": "flæskesteg",
+   "g": [
+    "koteletter",
+    "grisekød",
+    "frostvarer"
+   ]
+  },
+  "alkoholfri nozeco": {
+   "c": "vin",
+   "t": "vin",
+   "g": [
+    "mousserende vin",
+    "chardonnay"
+   ]
+  },
+  "sandwichstykke eller smørrebrødssandwich": {
+   "c": "kolonial",
+   "t": "sandwich",
+   "g": [
+    "smørrebrød",
+    "færdigret"
+   ],
+   "x": [
+    "faerdigret"
+   ]
+  },
+  "dunlet skyllemiddel eller vanish pulver": {
+   "c": "husholdning",
+   "t": "rengøring",
+   "g": [
+    "opvaskemiddel"
+   ]
+  },
+  "diy smykker": {
+   "c": "legetoej",
+   "t": "legetøj",
+   "g": [
+    "kreativt legetøj"
+   ]
+  },
+  "foret havehandske": {
+   "c": "boligting",
+   "t": "haveudstyr"
+  },
+  "selebamse": {
+   "c": "legetoej",
+   "t": "actionlegetøj"
+  },
+  "traktor med trailer": {
+   "c": "legetoej",
+   "t": "køretøj",
+   "g": [
+    "legetøj"
+   ]
+  },
+  "diy enhjørninge-vedhæng": {
+   "c": "boligting",
+   "t": "dekoration",
+   "g": [
+    "hobbykit"
+   ]
+  },
+  "zanetti grana pecorino romano": {
+   "c": "mejeri",
+   "t": "ost",
+   "g": [
+    "skæreost",
+    "ost"
+   ]
+  },
+  "grøn balance økologisk pålægs-chokolade": {
+   "c": "snacks",
+   "t": "chokolade",
+   "g": [
+    "paalaeg",
+    "økologisk"
+   ],
+   "x": [
+    "paalaeg"
+   ]
+  },
+  "irma varmrøget laks": {
+   "c": "fisk",
+   "t": "laks",
+   "g": [
+    "fersk fisk",
+    "laksefilet"
+   ]
+  },
+  "irma økologisk nougat fra økoladen*": {
+   "c": "snacks",
+   "t": "nougat",
+   "g": [
+    "økologisk",
+    "konfekt"
+   ]
+  },
+  "irma tørsaltet bacon*": {
+   "c": "koed",
+   "t": "bacon",
+   "g": [
+    "grisekød",
+    "økologisk"
+   ]
+  },
+  "garnier micellar water": {
+   "c": "husholdning",
+   "t": "showergel"
+  },
+  "juleskinke": {
+   "c": "koed",
+   "t": "julemad"
+  },
+  "koteletter, flæsk i skiver eller hakket grise- og kalvekød 8-12%": {
+   "c": "koed",
+   "t": "koteletter",
+   "g": [
+    "grisekød",
+    "hakket kød",
+    "flæskesteg"
+   ]
+  },
+  "salling princip autumn crisp druer": {
+   "c": "groent",
+   "t": "druer",
+   "g": [
+    "rodfrugter",
+    "økologisk"
+   ]
+  },
+  "kingpin, french telegram eller bravo": {
+   "c": "vin",
+   "t": "rødvin",
+   "g": [
+    "hvidvin",
+    "fransk vin",
+    "spansk vin"
+   ]
+  },
+  "hans baer, ish espumante eller cero": {
+   "c": "drikke",
+   "t": "alkoholfri",
+   "g": [
+    "vin"
+   ]
+  },
+  "toscatærte eller æbletærte med crumble": {
+   "c": "bagning",
+   "t": "kage"
+  },
+  "cirkel kaffe, gevalia eller cafe noir formalet kaffe eller cirkel kaffe hele bønner*": {
+   "c": "kolonial",
+   "t": "kaffe",
+   "g": [
+    "formalet kaffe",
+    "kaffebønner",
+    "økologisk kaffe"
+   ]
+  },
+  "cirkel kaffe, gevalia eller café noir formalet kaffe eller cirkel kaffe hele bønner": {
+   "c": "kolonial",
+   "t": "kaffe",
+   "g": [
+    "formalet kaffe",
+    "kaffebønner",
+    "økologisk kaffe"
+   ]
+  },
+  "hel dansk kylling": {
+   "c": "koed",
+   "t": "kylling",
+   "g": [
+    "hel kylling",
+    "fersk kød",
+    "kyllingekød"
+   ]
+  },
+  "dansk hakket kyllingekød 7-10% eller kyllingebrystfilet": {
+   "c": "koed",
+   "t": "kyllingekød",
+   "g": [
+    "hakket kød",
+    "økologisk kød"
+   ]
+  },
+  "hakket okse- eller grise/ kalvekød": {
+   "c": "koed",
+   "t": "hakket kød",
+   "g": [
+    "oksekød",
+    "grisekød"
+   ]
+  },
+  "dufte til ham": {
+   "c": "husholdning",
+   "t": "dufte"
+  },
+  "technic shimmer trio neglesæt": {
+   "c": "husholdning",
+   "t": "neglesæt"
+  },
+  "to øl implosion, easy pilsner, blanc 1664 eller jacobsen 6-pak": {
+   "c": "drikke",
+   "t": "øl",
+   "g": [
+    "pilsner",
+    "ølpakke"
+   ]
+  },
+  "jam shed, joseph pellerin côtes-du-rhône eller hans baer riesling": {
+   "c": "vin",
+   "t": "rødvin",
+   "g": [
+    "hvidvin",
+    "fransk vin",
+    "australsk vin"
+   ]
+  },
+  "riberhus eller castello aged havarti*": {
+   "c": "mejeri",
+   "t": "ost",
+   "g": [
+    "skiveost",
+    "ost"
+   ]
+  },
+  "to øl implosion alkoholfri lager": {
+   "c": "drikke",
+   "t": "alkoholfri",
+   "g": [
+    "øl",
+    "lager"
+   ]
+  },
+  "le arche valpolicella ripasso": {
+   "c": "vin",
+   "t": "rødvin",
+   "g": [
+    "italiensk vin",
+    "vin"
+   ]
+  },
+  "château grand puch bordeaux, faustino v reserva eller montgras organic": {
+   "c": "vin",
+   "t": "rødvin",
+   "g": [
+    "hvidvin",
+    "fransk vin"
+   ]
+  },
+  "shaker eller rund bakke": {
+   "c": "boligting",
+   "t": "køkkenudstyr"
+  },
+  "motor mille-bamse": {
+   "c": "legetoej",
+   "t": "bamse",
+   "g": [
+    "legetøj",
+    "dukke"
+   ]
+  },
+  "girafbamse": {
+   "c": "legetoej",
+   "t": "bamse",
+   "g": [
+    "pude"
+   ]
+  },
+  "vidal fleury gsm": {
+   "c": "vin",
+   "t": "rødvin",
+   "g": [
+    "italiensk vin",
+    "vin"
+   ]
+  },
+  "flapbog": {
+   "c": "legetoej",
+   "t": "bog",
+   "g": [
+    "børnebog"
+   ]
+  },
+  "chateau tanunda eller faustino v reserva": {
+   "c": "vin",
+   "t": "rødvin",
+   "g": [
+    "hvidvin",
+    "rosévin",
+    "australsk vin"
+   ]
+  },
+  "chester falls zinfandel eller southbank sauvignon blanc": {
+   "c": "vin",
+   "t": "rødvin",
+   "g": [
+    "hvidvin",
+    "australsk vin"
+   ]
+  },
+  "kikkoman sojasauce": {
+   "c": "kolonial",
+   "t": "sojasauce",
+   "g": [
+    "sauce",
+    "asiatisk mad"
+   ]
+  },
+  "hel fersk berberiand": {
+   "c": "koed",
+   "t": "fjerkræ",
+   "g": [
+    "kylling",
+    "økologisk"
+   ]
+  },
+  "duracell plus boost 12-pak batterier": {
+   "c": "elektronik",
+   "t": "batterier"
+  },
+  "xtra! kyllingelårfilet, hel kylling eller rose hakket kylling 7-10%": {
+   "c": "koed",
+   "t": "kyllingekød",
+   "g": [
+    "hakket kød",
+    "kyllingebryst"
+   ]
+  },
+  "z-zinfandel eller opi": {
+   "c": "vin",
+   "t": "rødvin",
+   "g": [
+    "italiensk vin"
+   ]
+  },
+  "quality street eller after eight": {
+   "c": "snacks",
+   "t": "konfekt",
+   "g": [
+    "chokolade",
+    "slik"
+   ]
+  },
+  "din likør cremet honning": {
+   "c": "snacks",
+   "t": "likør",
+   "g": [
+    "honning",
+    "chokolade"
+   ]
+  },
+  "thor appassimento, peter weinbach riesling medium dry eller crudo 2025": {
+   "c": "vin",
+   "t": "rødvin",
+   "g": [
+    "hvidvin",
+    "italiensk vin"
+   ]
+  },
+  "murph kreatinpulver eller gummies": {
+   "c": "husholdning",
+   "t": "kosttilskud"
+  },
+  "dansk kyllingefilet": {
+   "c": "koed",
+   "t": "kyllingekød",
+   "g": [
+    "fersk kød",
+    "kylling"
+   ]
+  },
+  "zonin primitivo eller brunello di montalcino cordella": {
+   "c": "vin",
+   "t": "rødvin",
+   "g": [
+    "italiensk vin"
+   ]
+  },
+  "ebrius governo eller pinot noir": {
+   "c": "vin",
+   "t": "rødvin",
+   "g": [
+    "italiensk vin"
+   ]
+  },
+  "flæsk i skiver, koteletter eller spareribs af dansk gris": {
+   "c": "koed",
+   "t": "grisekød",
+   "g": [
+    "flæskesteg",
+    "koteletter"
+   ]
+  },
+  "bagatella zinfandel, yealands single block organic eller cava recoda brut": {
+   "c": "vin",
+   "t": "rødvin",
+   "g": [
+    "hvidvin",
+    "rosévin",
+    "italiensk vin"
+   ]
+  },
+  "falasco ripasso superiore eller bianco 65": {
+   "c": "vin",
+   "t": "rødvin",
+   "g": [
+    "italiensk vin",
+    "vin"
+   ]
+  },
+  "sistema madkasse eller drikkedunk*": {
+   "c": "kolonial",
+   "t": "menu",
+   "g": [
+    "menu",
+    "faerdigret"
+   ],
+   "x": [
+    "faerdigret"
+   ]
+  },
+  "coop stegeflæsk": {
+   "c": "koed",
+   "t": "flaeskesteg",
+   "g": [
+    "steg"
+   ]
+  },
+  "bagatella zinfandel, giordano organic, exhib' rosé eller cava recoda": {
+   "c": "vin",
+   "t": "roedvin",
+   "g": [
+    "rosévin",
+    "vin",
+    "italiensk vin",
+    "fransk vin",
+    "spansk vin"
+   ]
+  },
+  "tørsaltet røget bacon af dansk frilandsgris": {
+   "c": "koed",
+   "t": "bacon",
+   "g": [
+    "paalaeg",
+    "oksekød"
+   ],
+   "x": [
+    "paalaeg"
+   ]
+  },
+  "olivier & lafont côtes du rhône rødvin eller côtes du rhône hvidvin": {
+   "c": "vin",
+   "t": "roedvin",
+   "g": [
+    "hvidvin",
+    "fransk vin"
+   ]
+  },
+  "cesari pinot grigio eller cesari essere valpolicella": {
+   "c": "vin",
+   "t": "roedvin",
+   "g": [
+    "italiensk vin",
+    "vin"
+   ]
+  },
+  "storvask": {
+   "c": "husholdning",
+   "t": "vaskemiddel",
+   "g": [
+    "rengøring",
+    "vaskemiddel"
+   ]
+  },
+  "poppelgris økologisk flæskesteg": {
+   "c": "koed",
+   "t": "flaeskesteg",
+   "g": [
+    "steg",
+    "økologisk"
+   ]
+  },
+  "marinerede rib eyes": {
+   "c": "koed",
+   "t": "steg",
+   "g": [
+    "oksekød",
+    "ribeye",
+    "steg"
+   ]
+  },
+  "vouvray vignobles lacheteau eller touraine sauvignon vignobles lacheteau": {
+   "c": "vin",
+   "t": "hvidvin",
+   "g": [
+    "fransk vin",
+    "vin"
+   ]
+  },
+  "dansk julemedister": {
+   "c": "koed",
+   "t": "juledrik",
+   "g": [
+    "juledrik",
+    "gløgg"
+   ]
+  },
+  "fersk andebryst af hvid - eller gul berberiand": {
+   "c": "koed",
+   "t": "ande"
+  },
+  "rose dansk kyllingebrystfilet eller -inderfilet": {
+   "c": "koed",
+   "t": "kyllingebryst",
+   "g": [
+    "kyllingekød",
+    "kylling"
+   ]
+  },
+  "julepuslespil 1000 brikker": {
+   "c": "legetoej",
+   "t": "puzzlespil",
+   "g": [
+    "legetøj",
+    "julepynt"
+   ]
+  },
+  "glaseret juleskinke": {
+   "c": "koed",
+   "t": "juledrik",
+   "g": [
+    "juledrik"
+   ]
+  },
+  "dame- eller herreskindhandsker*": {
+   "c": "boligting",
+   "t": "beklaedning"
+  },
+  "dameslippers eller -pyjamasbukser*": {
+   "c": "boligting",
+   "t": "beklaedning"
+  },
+  "cremant de haut mouleyre eller maison belvrey bourgogne chardonnay": {
+   "c": "vin",
+   "t": "hvidvin",
+   "g": [
+    "mousserende vin",
+    "chardonnay",
+    "fransk vin"
+   ]
+  },
+  "fersk frilandsgås": {
+   "c": "koed",
+   "t": "gaes"
+  },
+  "horneks odde jomfruhummersuppe": {
+   "c": "kolonial",
+   "t": "suppe",
+   "g": [
+    "suppe",
+    "hummus"
+   ]
+  },
+  "gullasch af okseinderlår af dansk kødkvæg": {
+   "c": "koed",
+   "t": "oksekød",
+   "g": [
+    "oksekød"
+   ]
+  },
+  "lammeculotte, -mørbrad eller -filet": {
+   "c": "koed",
+   "t": "lam"
+  },
+  "gevalia eller cafe noir instant kaffe eller merrild eller l'or hele kaffebønner": {
+   "c": "drikke",
+   "t": "kaffe",
+   "g": [
+    "kaffe"
+   ]
+  },
+  "rose kyllingebrystfilet eller -hele lår": {
+   "c": "koed",
+   "t": "kyllingebryst",
+   "g": [
+    "kyllingekød",
+    "kylling"
+   ]
+  },
+  "byg-selv bilvask eller byggeplads": {
+   "c": "legetoej",
+   "t": "byggeplads"
+  },
+  "knæstrømper eller 2-pak strømper med 25-60% uld": {
+   "c": "boligting",
+   "t": "strømper",
+   "g": [
+    "strømper"
+   ]
+  },
+  "quiz it": {
+   "c": "legetoej",
+   "t": "brætspil",
+   "g": [
+    "brætspil"
+   ]
+  },
+  "strømpebukser med for": {
+   "c": "boligting",
+   "t": "strømper",
+   "g": [
+    "strømper"
+   ]
+  },
+  "aida bordskåner": {
+   "c": "boligting",
+   "t": "boligpynt",
+   "g": [
+    "boligpynt",
+    "akrylgarn"
+   ]
+  },
+  "dame eller herre fleecejakke*": {
+   "c": "boligting",
+   "t": "beklaedning"
+  },
+  "château pontet saint-émilion grand cru eller mâcon-villages cave de lugny": {
+   "c": "vin",
+   "t": "roedvin",
+   "g": [
+    "fransk vin"
+   ]
+  },
+  "m.de ligny bourgogne chardonnay, økologisk collosorbo rosso di montalcino 2023 eller château la fleur boireau lalande de pomerol 2024": {
+   "c": "vin",
+   "t": "roedvin",
+   "g": [
+    "hvidvin",
+    "økologisk",
+    "italiensk vin"
+   ]
+  },
+  "bistronne pekingand": {
+   "c": "frost",
+   "t": "pekingand"
+  },
+  "francois martenot petit chablis eller van volxem riesling": {
+   "c": "vin",
+   "t": "hvidvin",
+   "g": [
+    "fransk vin",
+    "vin"
+   ]
+  },
+  "sloggi": {
+   "c": "boligting",
+   "t": "beklaedning"
+  },
+  "medjool dadler": {
+   "c": "groent",
+   "t": "dadler",
+   "g": [
+    "dadler",
+    "økologisk"
+   ]
+  },
+  "ratti langhe": {
+   "c": "vin",
+   "t": "roedvin",
+   "g": [
+    "italiensk vin",
+    "vin"
+   ]
+  },
+  "bacardi rom, nordsø bitter eller finlandia vodka": {
+   "c": "drikke",
+   "t": "spiritus",
+   "g": [
+    "rom",
+    "alkohol"
+   ]
+  },
+  "m. chapoutier côtes-du-rhône, mazzei fonterutoli no. 10 eller landgraf riesling spätlese": {
+   "c": "vin",
+   "t": "roedvin",
+   "g": [
+    "hvidvin",
+    "fransk vin"
+   ]
+  },
+  "faxe kondi eller pepsi": {
+   "c": "drikke",
+   "t": "sodavand",
+   "g": [
+    "cola",
+    "læskedrik",
+    "sodavand"
+   ]
+  },
+  "roastbeef af dansk kødkvæg": {
+   "c": "koed",
+   "t": "oksekød",
+   "g": [
+    "oksekød"
+   ]
+  },
+  "koskenkorva organic vodka": {
+   "c": "drikke",
+   "t": "spiritus",
+   "g": [
+    "alkohol"
+   ]
+  },
+  "far & søn økologisk alkoholfri wineproxie": {
+   "c": "vin",
+   "t": "vin",
+   "g": [
+    "vin",
+    "plantedrik"
+   ]
+  },
+  "il capolavoro, biologico eller jean marie garnier bag-in-box": {
+   "c": "vin",
+   "t": "roedvin",
+   "g": [
+    "hvidvin",
+    "rosévin",
+    "bag-in-box"
+   ]
+  },
+  "marques de caseres cava, le arche amarone eller faustino 1": {
+   "c": "vin",
+   "t": "roedvin",
+   "g": [
+    "mousserende vin",
+    "vin"
+   ]
+  },
+  "go dream-oplevelsesgave": {
+   "c": "andet",
+   "t": "gave"
+  },
+  "væglampe med sensor": {
+   "c": "boligting",
+   "t": "belysning",
+   "g": [
+    "lampe"
+   ]
+  },
+  "flaskekøler": {
+   "c": "boligting",
+   "t": "køkkenudstyr",
+   "g": [
+    "køkkenudstyr",
+    "opbevaring"
+   ]
+  },
+  "cocktailsæt": {
+   "c": "boligting",
+   "t": "køkkenudstyr",
+   "g": [
+    "tilbehør"
+   ]
+  },
+  "solcellelampe med sensor": {
+   "c": "boligting",
+   "t": "belysning",
+   "g": [
+    "lampe",
+    "belysning"
+   ]
+  },
+  "ginsæt": {
+   "c": "andet",
+   "t": "legetøj",
+   "g": [
+    "spiltilbehør",
+    "alkohol"
+   ]
+  },
+  "isspand med låg": {
+   "c": "frost",
+   "t": "ispand",
+   "g": [
+    "is",
+    "opbevaring"
+   ]
+  },
+  "redningskøretøjer": {
+   "c": "andet",
+   "t": "legetøj",
+   "g": [
+    "actionlegetøj",
+    "køretøj"
+   ]
+  },
+  "gotas de mar eller sancta yusta": {
+   "c": "vin",
+   "t": "hvidvin",
+   "g": [
+    "vin",
+    "spansk vin"
+   ]
+  },
+  "plastkugler i pose": {
+   "c": "andet",
+   "t": "legetøj",
+   "g": [
+    "plastboks"
+   ]
+  },
+  "sancta yusta garnacha": {
+   "c": "vin",
+   "t": "rødvin",
+   "g": [
+    "vin",
+    "spansk vin"
+   ]
+  },
+  "irma halehængt laks": {
+   "c": "fisk",
+   "t": "laks",
+   "g": [
+    "fersk fisk",
+    "laksefilet"
+   ]
+  },
+  "burmester 10 year old tawny special edition, lbv 2019 eller pocas reserve golden anniversary": {
+   "c": "vin",
+   "t": "portvin",
+   "g": [
+    "vin"
+   ]
+  },
+  "carmina luna, mchogan's eller fortune cove sauvignon blanc i boks": {
+   "c": "vin",
+   "t": "hvidvin",
+   "g": [
+    "vin",
+    "spansk vin",
+    "australsk vin"
+   ]
+  },
+  "the flag eller paris seduction i boks": {
+   "c": "vin",
+   "t": "hvidvin",
+   "g": [
+    "vin",
+    "australsk vin",
+    "bag-in-box"
+   ]
+  },
+  "pølsehorn": {
+   "c": "frost",
+   "t": "pølse",
+   "g": [
+    "pølser",
+    "frostvarer"
+   ]
+  },
+  "lammekoteletter": {
+   "c": "frost",
+   "t": "kød",
+   "g": [
+    "koteletter",
+    "frostvarer"
+   ]
+  },
+  "gammel dansk": {
+   "c": "drikke",
+   "t": "alkohol",
+   "g": [
+    "alkohol",
+    "gin",
+    "whisky"
+   ]
+  },
+  "porto valdouro 10 years old port": {
+   "c": "vin",
+   "t": "portvin",
+   "g": [
+    "vin",
+    "portvin"
+   ]
+  },
+  "santa rita medalla real gran reserva": {
+   "c": "vin",
+   "t": "rødvin",
+   "g": [
+    "hvidvin",
+    "vin",
+    "chardonnay"
+   ]
+  },
+  "le preare passatempo": {
+   "c": "vin",
+   "t": "hvidvin",
+   "g": [
+    "rødvin",
+    "rosévin",
+    "vin",
+    "bag-in-box"
+   ]
+  },
+  "santa luna": {
+   "c": "vin",
+   "t": "rødvin",
+   "g": [
+    "hvidvin",
+    "rosévin",
+    "vin",
+    "bag-in-box"
+   ]
+  },
+  "løgismose bag-in-box": {
+   "c": "vin",
+   "t": "rødvin",
+   "g": [
+    "hvidvin",
+    "rosévin",
+    "vin",
+    "bag-in-box"
+   ]
+  },
+  "grant's whisky, dr. nielsen bitter, råstoff shots eller underberg box": {
+   "c": "drikke",
+   "t": "alkohol",
+   "g": [
+    "whisky"
+   ]
+  },
+  "olivo koldpresset ekstra jomfru olivenolie": {
+   "c": "kolonial",
+   "t": "olie",
+   "g": [
+    "olivenolie",
+    "økologisk"
+   ]
+  },
+  "barbaresco magno rødvin eller tofterup brothers tempranillo ribera del duero crianza": {
+   "c": "vin",
+   "t": "rødvin",
+   "g": [
+    "vin"
+   ]
+  },
+  "marzal albariño rías baíxas eller chablis": {
+   "c": "vin",
+   "t": "hvidvin",
+   "g": [
+    "vin",
+    "chardonnay"
+   ]
+  },
+  "selepude": {
+   "c": "andet",
+   "t": "legetøj",
+   "g": [
+    "babyudstyr",
+    "børnetøj"
+   ]
+  },
+  "quality street": {
+   "c": "snacks",
+   "t": "slik",
+   "g": [
+    "konfekt",
+    "chokoladebar"
+   ]
+  },
+  "ribbenssteg fra antonius": {
+   "c": "koed",
+   "t": "steg",
+   "g": [
+    "flæskesteg",
+    "grisekød"
+   ]
+  },
+  "julerose i kurv": {
+   "c": "boligting",
+   "t": "blomster",
+   "g": [
+    "julepynt",
+    "blomsterdekoration"
+   ]
+  },
+  "køkkenchef vaffeljern": {
+   "c": "elektronik",
+   "t": "køkkenudstyr"
+  },
+  "tullamore dew whiskey, fernet-branca bitter eller gammel dansk bitter": {
+   "c": "drikke",
+   "t": "alkohol",
+   "g": [
+    "whisky",
+    "rom"
+   ]
+  },
+  "sbs powerbank 10.000 mah": {
+   "c": "elektronik",
+   "t": "computerudstyr",
+   "g": [
+    "usb"
+   ]
+  },
+  "sous vide poser": {
+   "c": "husholdning",
+   "t": "tilbehør",
+   "g": [
+    "opbevaring"
+   ]
+  },
+  "gotas de mar godello fermantado barrica": {
+   "c": "vin",
+   "t": "hvidvin",
+   "g": [
+    "vin"
+   ]
+  },
+  "réserve du palais côtes du rhône, bree riesling eller pinot noir rosé": {
+   "c": "vin",
+   "t": "hvidvin",
+   "g": [
+    "rødvin",
+    "rosévin",
+    "vin"
+   ]
+  },
+  "riva leone barolo 2021, labouré-roi chablis eller le preare amarone classico": {
+   "c": "vin",
+   "t": "rødvin",
+   "g": [
+    "hvidvin",
+    "vin",
+    "chardonnay"
+   ]
+  },
+  "marathon": {
+   "c": "boligting",
+   "t": "tøj"
+  },
+  "auguste bessac châteauneuf du pape eller frescobaldi campone brunello": {
+   "c": "vin",
+   "t": "rødvin",
+   "g": [
+    "vin"
+   ]
+  },
+  "gourmetsaltet flæskesteg": {
+   "c": "koed",
+   "t": "steg",
+   "g": [
+    "flæskesteg",
+    "grisekød"
+   ]
+  },
+  "m. chapoutier crozes-hermitage, frescobaldi chianti rufina riserva nipozzano, châteauneuf-du-pape vignerons de l’enclave eller økologisk sancerre domaine des côtes blanches": {
+   "c": "vin",
+   "t": "rødvin",
+   "g": [
+    "hvidvin",
+    "vin",
+    "økologisk"
+   ]
+  },
+  "chivas regal whisky, johnnie walker black label whisky eller malfy gin": {
+   "c": "drikke",
+   "t": "alkohol",
+   "g": [
+    "whisky",
+    "gin"
+   ]
+  },
+  "chivas regal whisky eller puntacana muy viejo rom": {
+   "c": "drikke",
+   "t": "alkohol",
+   "g": [
+    "whisky",
+    "rom"
+   ]
+  },
+  "sobczyk køkkenserie": {
+   "c": "elektronik",
+   "t": "køkkenudstyr"
+  },
+  "gestus dansk kyllinge-brystfilet eller kyllingeinderfilet": {
+   "c": "koed",
+   "t": "kød",
+   "g": [
+    "kylling",
+    "kyllingebryst"
+   ]
+  },
+  "fiskeplatte": {
+   "c": "menu",
+   "t": "færdigmad",
+   "g": [
+    "fisk",
+    "menu"
+   ],
+   "x": [
+    "faerdigret"
+   ]
+  },
+  "flæskesteg fra antonius": {
+   "c": "koed",
+   "t": "steg",
+   "g": [
+    "flæskesteg",
+    "grisekød"
+   ]
+  },
+  "olivier & lafont châteauneuf du pape": {
+   "c": "vin",
+   "t": "rødvin",
+   "g": [
+    "vin"
+   ]
+  },
+  "termo- eller texstøvler": {
+   "c": "boligting",
+   "t": "tøj"
+  },
+  "håndmixer med opbevaringsboks": {
+   "c": "elektronik",
+   "t": "køkkenudstyr",
+   "g": [
+    "opbevaring"
+   ]
+  },
+  "marathon woman": {
+   "c": "boligting",
+   "t": "tøj"
+  },
+  "køkkenchef frituregryde": {
+   "c": "elektronik",
+   "t": "køkkenudstyr"
+  },
+  "the botanist islay dry gin eller braastad v.s.o.p cognac": {
+   "c": "drikke",
+   "t": "alkohol",
+   "g": [
+    "gin"
+   ]
+  },
+  "penfolds father 10 års grand tawny": {
+   "c": "vin",
+   "t": "portvin",
+   "g": [
+    "vin"
+   ]
+  },
+  "ramón bilbao rioja crianza, terra twins california chardonnay, pinot noir eller le preare ripasso classico superiore": {
+   "c": "vin",
+   "t": "vin",
+   "g": [
+    "vin",
+    "fransk vin",
+    "spansk vin",
+    "italiensk vin",
+    "chardonnay"
+   ]
+  },
+  "prosonic soundbar": {
+   "c": "elektronik",
+   "t": "soundbar",
+   "g": [
+    "lydudstyr"
+   ]
+  },
+  "davidoff cool water": {
+   "c": "drikke",
+   "t": "parfume"
+  },
+  "holiday trolley": {
+   "c": "boligting",
+   "t": "tøjvogn",
+   "g": [
+    "opbevaring",
+    "legetøj"
+   ]
+  },
+  "homewearsæt": {
+   "c": "boligting",
+   "t": "tøj",
+   "g": [
+    "beklædning"
+   ]
+  },
+  "flannel pyjamas": {
+   "c": "boligting",
+   "t": "tøj",
+   "g": [
+    "beklædning"
+   ]
+  },
+  "sistema brilliance madopbevaring 14-dele*": {
+   "c": "boligting",
+   "t": "køkkenudstyr",
+   "g": [
+    "køkkenudstyr",
+    "opbevaring",
+    "stentøj"
+   ]
+  },
+  "gin mare": {
+   "c": "drikke",
+   "t": "gin",
+   "g": [
+    "gin",
+    "spiritus"
+   ]
+  },
+  "buketbinderi": {
+   "c": "boligting",
+   "t": "blomsterdekoration",
+   "g": [
+    "blomsterdekoration",
+    "blomster"
+   ]
+  },
+  "ronsard kalkun": {
+   "c": "frost",
+   "t": "kylling",
+   "g": [
+    "kylling",
+    "kyllingekød",
+    "frostvarer"
+   ]
+  },
+  "digital mikrobølgeovn": {
+   "c": "elektronik",
+   "t": "mikrobølgeovn",
+   "g": [
+    "køkkenudstyr"
+   ]
+  },
+  "køkkenmaskine": {
+   "c": "elektronik",
+   "t": "køkkenmaskine",
+   "g": [
+    "køkkenudstyr"
+   ]
+  },
+  "château tour perey saint emilion grand cru 2022, castellare di castellina chianti classico, le ragose ripasso classico superiore eller rocca di frassinello ornello toscana 2023": {
+   "c": "vin",
+   "t": "vin",
+   "g": [
+    "vin",
+    "fransk vin",
+    "italiensk vin"
+   ]
+  },
+  "anthon berg diplomat": {
+   "c": "koed",
+   "t": "oksekød",
+   "g": [
+    "oksekød",
+    "hakket kød",
+    "paalaeg"
+   ],
+   "x": [
+    "paalaeg"
+   ]
+  },
+  "dalwhinnie 15 års single malt whisky eller rémy martin v.s.o.p. cognac fine champagne": {
+   "c": "drikke",
+   "t": "whisky",
+   "g": [
+    "spiritus"
+   ]
+  },
+  "global lightweight trolley": {
+   "c": "boligting",
+   "t": "tøjvogn",
+   "g": [
+    "opbevaring",
+    "legetøj"
+   ]
+  },
+  "sous vide stav": {
+   "c": "elektronik",
+   "t": "sous vide",
+   "g": [
+    "køkkenudstyr"
+   ]
+  },
+  "passion du gourmet hel gås": {
+   "c": "frost",
+   "t": "gås",
+   "g": [
+    "frostvarer"
+   ]
+  },
+  "explore trolley": {
+   "c": "boligting",
+   "t": "tøjvogn",
+   "g": [
+    "opbevaring",
+    "legetøj"
+   ]
+  },
+  "rømø airfryer": {
+   "c": "elektronik",
+   "t": "airfryer",
+   "g": [
+    "køkkenudstyr"
+   ]
+  },
+  "økologisk dansk and": {
+   "c": "koed",
+   "t": "and",
+   "g": [
+    "and",
+    "hel and",
+    "økologisk",
+    "økologisk kød"
+   ]
+  },
+  "volo multi minikaffemaskine": {
+   "c": "elektronik",
+   "t": "kaffemaskine",
+   "g": [
+    "køkkenudstyr"
+   ]
+  },
+  "32hn6026": {
+   "c": "elektronik",
+   "t": "tv",
+   "g": [
+    "elektronik"
+   ]
+  },
+  "43nu800": {
+   "c": "elektronik",
+   "t": "tv",
+   "g": [
+    "elektronik"
+   ]
   }
  }
 }
