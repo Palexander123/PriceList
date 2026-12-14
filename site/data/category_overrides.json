@@ -46349,6 +46349,261 @@
    "g": [
     "elektronik"
    ]
+  },
+  "samsung galaxy watch 8 44mm bt": {
+   "c": "elektronik",
+   "t": "smartwatch",
+   "g": [
+    "smartwatch"
+   ]
+  },
+  "samsung": {
+   "c": "elektronik",
+   "t": "tv"
+  },
+  "kondenstørretumbler": {
+   "c": "boligting",
+   "t": "opvaskemaskine",
+   "g": [
+    "opvaskemaskine"
+   ]
+  },
+  "minihakker": {
+   "c": "boligting",
+   "t": "hakkere"
+  },
+  "robotvinduesvasker": {
+   "c": "boligting",
+   "t": "vinduesvasker"
+  },
+  "garnmarked*": {
+   "c": "husholdning",
+   "t": "håndarbejde",
+   "g": [
+    "strømpegarn"
+   ]
+  },
+  "ama madlavning*": {
+   "c": "kolonial",
+   "t": "sauce",
+   "g": [
+    "madlavning"
+   ]
+  },
+  "state eller powerade": {
+   "c": "drikke",
+   "t": "energidrik",
+   "g": [
+    "energidrik",
+    "varme drikke"
+   ]
+  },
+  "kleenex lommeletter*": {
+   "c": "husholdning",
+   "t": "servietter",
+   "g": [
+    "servietter"
+   ]
+  },
+  "mini romaine": {
+   "c": "groent",
+   "t": "salat",
+   "g": [
+    "grøntsager"
+   ]
+  },
+  "arla laktosefri piskefløde eller hytteost": {
+   "c": "mejeri",
+   "t": "fløde",
+   "g": [
+    "mejeri"
+   ]
+  },
+  "plastkugler i æske": {
+   "c": "legetoej",
+   "t": "plastik",
+   "g": [
+    "legetøj"
+   ]
+  },
+  "thise økologisk skyr eller græsk inspireret yoghurt*": {
+   "c": "mejeri",
+   "t": "yoghurt",
+   "g": [
+    "skyr",
+    "græsk yoghurt",
+    "økologisk"
+   ]
+  },
+  "årskalendere 2027": {
+   "c": "boligting",
+   "t": "kalender"
+  },
+  "vel opvaskemiddel*": {
+   "c": "husholdning",
+   "t": "opvaskemiddel",
+   "g": [
+    "opvaskemiddel",
+    "vaskemiddel",
+    "rengøring"
+   ]
+  },
+  "irma frisk pappar- delle eller tagliolini*": {
+   "c": "kolonial",
+   "t": "pasta",
+   "g": [
+    "nudler",
+    "økologisk"
+   ]
+  },
+  "peka brunede kartofler eller coop flødekartofler": {
+   "c": "frost",
+   "t": "kartofler",
+   "g": [
+    "frostvarer"
+   ]
+  },
+  "dan cake premium kager": {
+   "c": "bagning",
+   "t": "kager",
+   "g": [
+    "kager",
+    "konfekt"
+   ]
+  },
+  "irma knækbrød*": {
+   "c": "bagning",
+   "t": "knækbrød",
+   "g": [
+    "rugbrød",
+    "knækbrød",
+    "brød"
+   ]
+  },
+  "salami eller pølser": {
+   "c": "koed",
+   "t": "pølser",
+   "g": [
+    "pølser",
+    "paalaeg"
+   ],
+   "x": [
+    "paalaeg"
+   ]
+  },
+  "økologisk godmorgen eller valsølille juice": {
+   "c": "drikke",
+   "t": "juice",
+   "g": [
+    "økologisk",
+    "juice",
+    "morgenmad"
+   ]
+  },
+  "ultra all-in-one opvaskekapsler": {
+   "c": "husholdning",
+   "t": "opvaskemiddel",
+   "g": [
+    "opvaskemiddel"
+   ]
+  },
+  "sandwich": {
+   "c": "menu",
+   "t": "sandwich",
+   "g": [
+    "sandwichbrød",
+    "smørrebrød",
+    "færdigret"
+   ],
+   "x": [
+    "faerdigret"
+   ]
+  },
+  "stuhr shampoo eller balsam*": {
+   "c": "husholdning",
+   "t": "shampoo",
+   "g": [
+    "shampoo"
+   ]
+  },
+  "røde kronelys*": {
+   "c": "boligting",
+   "t": "dekoration",
+   "g": [
+    "kronelys",
+    "julelys",
+    "dekoration"
+   ]
+  },
+  "diy enhjørningevedhæng": {
+   "c": "legetoej",
+   "t": "creativt legetøj"
+  },
+  "libero comfort eller up&go bleer*": {
+   "c": "husholdning",
+   "t": "babypleje",
+   "g": [
+    "bleer",
+    "engangsbleer",
+    "babyudstyr"
+   ]
+  },
+  "kalanchoe i skjuler": {
+   "c": "boligting",
+   "t": "blomster",
+   "g": [
+    "blomsterdekoration"
+   ]
+  },
+  "køkkenchef skæremaskine": {
+   "c": "boligting",
+   "t": "køkkenudstyr",
+   "g": [
+    "køkkenudstyr"
+   ]
+  },
+  "sobczyk køkkenserie*": {
+   "c": "boligting",
+   "t": "køkkenudstyr"
+  },
+  "juledekoration": {
+   "c": "boligting",
+   "t": "julepynt",
+   "g": [
+    "dekoration",
+    "julepynt"
+   ]
+  },
+  "sweatbukser": {
+   "c": "boligting",
+   "t": "beklædning"
+  },
+  "masi costasera amarone": {
+   "c": "vin",
+   "t": "rødvin",
+   "g": [
+    "italiensk vin",
+    "vin"
+   ]
+  },
+  "the lite trolley": {
+   "c": "boligting",
+   "t": "møbler",
+   "g": [
+    "tøjvask"
+   ]
+  },
+  "lancome la vie est belle edp eller paco rabanne invictus edt": {
+   "c": "boligting",
+   "t": "parfume"
+  },
+  "carolina herrera good girl": {
+   "c": "boligting",
+   "t": "parfume"
+  },
+  "lancome la vie est belle": {
+   "c": "boligting",
+   "t": "parfume"
   }
  }
 }
